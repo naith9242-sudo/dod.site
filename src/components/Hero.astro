@@ -1,0 +1,14 @@
+---
+// Props: title, subtitle, primary, primaryLink, secondary, secondaryLink
+const { title, subtitle, primary, primaryLink, secondary, secondaryLink } = Astro.props;
+---
+<section class="pt-28 pb-10">
+  <div class="max-w-6xl mx-auto p-6 text-center">
+    <h1 class="text-4xl md:text-5xl font-bold mb-4">{title}</h1>
+    <p class="text-lg md:text-xl mb-6">{subtitle}</p>
+    <div class="flex justify-center gap-4">
+      <a href={primaryLink} class="px-6 py-3 bg-cyan-500 text-white rounded-md">{primary}</a>
+      <a href={secondaryLink} class="px-6 py-3 border rounded-md">{secondary}</a>
+    </div>
+  </div>
+</section>

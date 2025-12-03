@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import Hero from '../components/Hero.astro';
+import Card from '../components/Card.astro';
+---
+<BaseLayout>
+  <Hero
+    title="Seu Servidor, Do Seu Jeito"
+    subtitle="Organizado, seguro e pronto para crescer — uma comunidade feita para você."
+    primary="Entrar no Servidor"
+    primaryLink="https://discord.com/"
+    secondary="Ver Categorias"
+    secondaryLink="/categorias"
+  />
+  <section class="max-w-6xl mx-auto grid md:grid-cols-3 gap-6 p-6">
+    <Card title="Moderação Ativa" text="Equipe treinada e pronta para manter tudo seguro." />
+    <Card title="Categorias Para Todos" text="Chat, memes, artes, calls e muito mais." />
+    <Card title="Eventos Semanais" text="Diversão garantida toda semana." />
+  </section>
+
+  <section class="mt-16 p-6 max-w-5xl mx-auto">
+    <h2 class="text-3xl font-bold mb-4">Por que confiar em nosso servidor?</h2>
+    <ul class="list-disc ml-6 leading-relaxed">
+      <li>Estrutura profissional e organizada</li>
+      <li>Equipe experiente</li>
+      <li>Regras claras e ambiente seguro</li>
+      <li>Atualizações frequentes</li>
+      <li>Suporte profissional</li>
+    </ul>
+  </section>
+</BaseLayout>

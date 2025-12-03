@@ -1,0 +1,8 @@
+---
+// title, link
+const { title, link } = Astro.props;
+---
+<a href={link} class="block p-6 bg-white rounded-lg shadow-sm hover:shadow-md transition">
+  <h3 class="font-semibold text-xl mb-2">{title}</h3>
+  <p class="text-sm text-gray-600">Veja a categoria {title} e suas regras.</p>
+</a>

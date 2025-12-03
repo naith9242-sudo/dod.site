@@ -1,0 +1,23 @@
+---
+// Base layout
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+<html lang="pt-br">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <slot name="head">
+      <title>NomeDoServidor — Comunidade Segura</title>
+      <meta name="description" content="Site oficial de apresentação do servidor. Segurança, categorias e suporte." />
+    </slot>
+    <link rel="stylesheet" href="/styles/global.css" />
+  </head>
+  <body class="min-h-screen">
+    <Header />
+    <main>
+      <slot />
+    </main>
+    <Footer />
+  </body>
+</html>

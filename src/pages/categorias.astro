@@ -1,0 +1,27 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import CategoryCard from '../components/CategoryCard.astro';
+
+const lista = [
+  { nome: "Chat", link: "/categorias/chat" },
+  { nome: "Memes", link: "/categorias/memes" },
+  { nome: "Fan Art", link: "/categorias/fan-art" },
+  { nome: "Mídias", link: "/categorias/midias" },
+  { nome: "Comandos", link: "/categorias/comandos" },
+  { nome: "Divulgação", link: "/categorias/divulgacao" },
+  { nome: "Entretenimento", link: "/categorias/entretenimento" },
+  { nome: "Calls / Música", link: "/categorias/calls" },
+  { nome: "Privados", link: "/categorias/privados" }
+]
+---
+<BaseLayout>
+  <section class="pt-24 max-w-6xl mx-auto p-6">
+    <h1 class="text-4xl font-bold text-center mb-4">Categorias</h1>
+    <p class="text-center mb-8">Explore todas as áreas do servidor.</p>
+    <div class="grid md:grid-cols-3 gap-6">
+      {lista.map(cat => (
+        <CategoryCard title={cat.nome} link={cat.link} />
+      ))}
+    </div>
+  </section>
+</BaseLayout>

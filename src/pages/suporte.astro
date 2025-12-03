@@ -1,0 +1,26 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+---
+<BaseLayout>
+  <section class="pt-24 max-w-4xl mx-auto p-6">
+    <h1 class="text-3xl font-bold mb-4">Suporte</h1>
+    <p class="mb-4">Estamos aqui para ajudar. Use o formulário ou entre no Discord para suporte em tempo real.</p>
+
+    <h2 class="font-semibold text-xl mb-2">FAQ</h2>
+    <ul class="list-disc ml-6 mb-6">
+      <li>Como entrar no servidor? — Use o botão na Home.</li>
+      <li>Como reportar um usuário? — Use o canal de denúncias no Discord ou envie uma mensagem aqui.</li>
+    </ul>
+
+    <h2 class="font-semibold text-xl mb-2">Formulário</h2>
+    <form method="POST" action="/.netlify/functions/support">
+      <label class="block mb-2">Nome</label>
+      <input name="name" class="border p-2 w-full mb-3" />
+      <label class="block mb-2">Email</label>
+      <input name="email" class="border p-2 w-full mb-3" />
+      <label class="block mb-2">Mensagem</label>
+      <textarea name="message" class="border p-2 w-full mb-3"></textarea>
+      <button type="submit" class="px-4 py-2 bg-cyan-500 text-white rounded-md">Enviar</button>
+    </form>
+  </section>
+</BaseLayout>
